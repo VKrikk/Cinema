@@ -1993,6 +1993,23 @@
         <common>true</common>
       </edit>
     </columns>
+    <columns>
+      <name>Предопределенный</name>
+      <title>
+        <key>ru</key>
+        <value>Предопределенный</value>
+      </title>
+      <id>4</id>
+      <valueType>
+        <types>Boolean</types>
+      </valueType>
+      <view>
+        <common>true</common>
+      </view>
+      <edit>
+        <common>true</common>
+      </edit>
+    </columns>
   </attributes>
   <attributes>
     <name>Аннотация</name>
