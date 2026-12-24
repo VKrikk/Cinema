@@ -207,6 +207,10 @@
             <dataPath xsi:type="form:DataPath">
               <segments>Объект.ДатаВыхода</segments>
             </dataPath>
+            <handlers>
+              <event>OnChange</event>
+              <name>ГодВыпускаПриИзменении</name>
+            </handlers>
             <extendedTooltip>
               <name>ГодВыпускаExtendedTooltip</name>
               <id>60</id>
